@@ -1,1 +1,1 @@
-Welcome to the everything wiki!
+This is all my views while working on AdWyze. 
